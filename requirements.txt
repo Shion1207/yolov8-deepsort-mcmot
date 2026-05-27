@@ -1,0 +1,11 @@
+ultralytics
+deep-sort-realtime
+opencv-python
+
+# Bổ sung
+numpy
+torch
+torchvision
+filterpy
+lap
+pandas

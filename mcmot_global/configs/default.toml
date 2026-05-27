@@ -1,0 +1,34 @@
+[pipeline]
+model = "yolov8n.pt"
+classes = ["person"]
+confidence = 0.5
+match_threshold = 0.72
+same_camera_match = false
+
+[tracker]
+max_age = 15
+min_hits_for_global = 3
+
+[video]
+width = 640
+height = 360
+fps = 25.0
+display = false
+
+[reid]
+gallery_size = 8
+update_alpha = 0.2
+
+[io]
+output_dir = "outputs_global"
+features_csv = "outputs_global/global_features.csv"
+tracks_csv = "outputs_global/tracks.csv"
+matches_csv = "outputs_global/global_matches.csv"
+
+[[sources]]
+id = "cam1"
+path = "cam0_RLC.mp4"
+
+[[sources]]
+id = "cam2"
+path = "cam1_RLC.mp4"
